@@ -1,0 +1,19 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: rgb(0, 0, 33);
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+section{
+  margin: 0px 48px;
+}
+
+@media screen {
+  section{
+    margin: 0px 26px;
+  }
+}
